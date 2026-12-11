@@ -1,0 +1,12 @@
+{
+  "name": "Ramanlal Shorawala International School · School Desk",
+  "short_name": "School Desk",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#142337",
+  "background_color": "#f4f6f9",
+  "icons": [
+    { "src": "/crest.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/crest512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
